@@ -1,1 +1,1 @@
-
+This project compares two models for classifying emails as phishing or legitimate. Both models analyze keywords and contextual information from the email subject line and the first 48 words of the email body.
